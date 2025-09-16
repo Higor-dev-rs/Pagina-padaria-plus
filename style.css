@@ -1,0 +1,72 @@
+.secao {
+    width: 700px;
+    margin: 20px auto;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.imagem-logo {
+    width: 200px;
+}
+
+a {
+    margin: 0 10px;
+    color: #542f0c;
+}
+
+h1 {
+    font-size: 30px;
+    margin-top: 30px;
+    padding-top: 30px;
+    margin-bottom: 0;
+    border-top: 1px solid #de8e37;
+}
+
+h2 {
+    font-weight: normal;
+    color: #de8e37;
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 26px;
+}
+
+h4 {
+    font-size: 24px;
+}
+
+.imagem-banner {
+    width: 400px;
+}
+
+
+.secao-destaque {
+    background-color: #de8e37;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.secao-destaque p {
+    width: 500px;
+    line-height: 30px;
+    margin: 5px auto;
+}
+
+p span {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.imagem-produtos {
+    width: 700px;
+}
+
+.logo-whatsapp {
+    width: 50px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
